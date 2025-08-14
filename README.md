@@ -1,1 +1,4 @@
-# Banqueros-privados-hologr-ficos-y-su-rol-como-asesores-virtuales-
+# Banqueros-privados-holográficos-y-su-rol-como-asesores-virtuales-
+Entidades financieras incorporaron esta innovación que se posiciona como el punto de inflexión en la banca. 
+La transformación de la banca privada es un hecho, en el camino hacia una transición digital en sus procedimientos. La inteligencia artificial, el aprendizaje automático y la computación holográfica están dando forma a una nueva era de asesoría financiera, en la que el rol de los banqueros privados  atraviesa un profundo cambio con el uso de los  banqueros privados holográficos. 
+Los banqueros privados holográficos se posicionan como la gran  novedad en el área. Se trata de una  propuesta que prometen transformar la relación entre  clientes de alto patrimonio y sus asesores financieros, brindando las respuestas y servicios que necesita este tipo de clientes, con grandes exigencias. 
